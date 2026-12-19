@@ -1,35 +1,46 @@
-'use client'
-import { Inter } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import RootContext from "./components/config/rootcontext";
-import { useState } from "react";
-import Toast from "./components/toast";
-import Head from "next/head";
+import Providers from "./providers";
+import { site } from "./components/data";
 
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-});
+const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
+const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
 
+export const metadata = {
+  metadataBase: new URL(site.url),
+  title: `${site.name} | ${site.role}`,
+  description:
+    "Portfolio of Bheemudu Guguloth, a Senior Software Developer specialising in React, Next.js, React Native and the MERN stack. OTT, real-estate CRM and enterprise dashboards.",
+  keywords: ["Bheemudu Guguloth", "MERN developer", "React developer", "Next.js", "React Native", "Frontend developer Hyderabad"],
+  openGraph: {
+    title: `${site.name} | ${site.role}`,
+    description: "I build fast, scalable products for web, mobile & TV.",
+    url: site.url,
+    siteName: site.name,
+    images: [{ url: site.photo }],
+    type: "website",
+  },
+  twitter: { card: "summary_large_image" },
+};
+
+export const viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fafaf9" },
+    { media: "(prefers-color-scheme: dark)", color: "#08090a" },
+  ],
+};
+
+// Applies the saved theme before paint so there is no flash. Dark is the default.
+const themeScript = `(function(){try{var t=localStorage.getItem('theme');document.documentElement.classList.toggle('dark',t!=='light');}catch(e){document.documentElement.classList.add('dark');}})();`;
 
 export default function RootLayout({ children }) {
-  const [rootContext, setRootContext] = useState({
-    toast: { show: false, dismiss: true, type: '', title: '', message: '' }
-  });
   return (
-    <html lang="en">
-      <Head>
-        <title>Bheemudu Guguloth | MERN Stack Developer</title>
-        <meta
-          name="description"
-          content="Portfolio of Bheemudu Guguloth - Full Stack Developer with 4+ years experience in MERN, React Native, OTT & Real Estate platforms."
-        />
-      </Head>
-      <body className={`${inter.className} antialiased overflow-x-hidden`}>
-        <RootContext.Provider value={{ rootContext, setRootContext }}>
-          <main>{children}</main>
-          {rootContext?.toast && <Toast />}
-        </RootContext.Provider>
+    <html lang="en" className={`dark ${geist.variable} ${geistMono.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="noise font-sans antialiased">
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
