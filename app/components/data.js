@@ -20,6 +20,22 @@ export const site = {
     codeBadge: "React · Next · Node",
 };
 
+// Search-engine + link-preview text (used by app/layout.js and app/opengraph-image.js).
+// After changing this, re-check shared links with LinkedIn Post Inspector / opengraph.xyz.
+export const seo = {
+    title: "Bheemudu Guguloth | Senior Full-Stack Developer (React, Next.js, Node.js)",
+    description:
+        "Senior Software Developer with 4+ years building full-stack web, mobile & desktop products. Solo builder of SalesBeez (10K+ downloads) and Vyma HRMS SaaS.",
+    ogHeadline: "Senior Full-Stack Developer",
+    ogTagline: "Built SalesBeez (10K+ downloads) & Vyma HRMS SaaS solo, end to end.",
+    ogChips: ["React", "Next.js", "Node.js", "TypeScript"],
+    keywords: [
+        "Bheemudu Guguloth", "Bheema Guguloth", "Full-stack developer", "Senior software developer",
+        "React developer", "Next.js developer", "Node.js developer", "TypeScript",
+        "React Native", "Capacitor", "Tauri", "SaaS developer", "Hyderabad",
+    ],
+};
+
 export const social = {
     email: "bheemudug@gmail.com",
     phone: "+91 9000133416",
