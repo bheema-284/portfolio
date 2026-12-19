@@ -90,3 +90,11 @@ export function LinkedinIcon({ size = 18, className = "" }) {
     </svg>
   );
 }
+
+export function PlayIcon({ size = 16, className = "" }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden className={className}>
+      <path d="M3.6 1.8a1.5 1.5 0 0 0-.6 1.2v18a1.5 1.5 0 0 0 .6 1.2l10.2-10.2L3.6 1.8Zm11.6 11.6 2.6 2.6-11.7 6.7 9.1-9.3Zm3.9-4.2 2.9 1.7a1.3 1.3 0 0 1 0 2.2l-2.9 1.7-2.9-2.8 2.9-2.8ZM6.1 1.3l11.7 6.7-2.6 2.6-9.1-9.3Z" />
+    </svg>
+  );
+}

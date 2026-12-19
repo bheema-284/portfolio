@@ -7,7 +7,7 @@ import {
   Server, Smartphone, Sparkles, Workflow,
 } from "lucide-react";
 import { about, awards, competencies, education, experience, projects, site, stack, stats } from "../data";
-import { Chip, Counter, GithubIcon, Reveal, SectionHeading, SpotlightCard } from "./ui";
+import { Chip, Counter, GithubIcon, PlayIcon, Reveal, SectionHeading, SpotlightCard } from "./ui";
 
 const icons = { Code, Server, Smartphone, Database, Gauge, Workflow, Cloud };
 
@@ -223,15 +223,30 @@ function ProjectCard({ p, index }) {
           <span>{String(index + 1).padStart(2, "0")}</span>
         </div>
         <h3 className="mt-3 text-xl font-semibold tracking-tight">{p.title}</h3>
+        {(p.stats?.length > 0 || p.ios) && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {p.stats?.map((s) => (
+              <span key={s} className="rounded-full bg-accent/10 px-2.5 py-1 text-[11px] font-medium text-accent">{s}</span>
+            ))}
+            {p.ios === "soon" && (
+              <span className="rounded-full border border-dashed border-line px-2.5 py-1 text-[11px] text-muted">iOS coming soon</span>
+            )}
+          </div>
+        )}
         <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
         <div className="mt-5 flex flex-wrap gap-2">
           {p.tech.map((t) => <Chip key={t}>{t}</Chip>)}
         </div>
-        {(p.link || p.github) && (
-          <div className="mt-6 flex items-center gap-4 text-sm font-medium">
+        {(p.link || p.github || p.android) && (
+          <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-medium">
             {p.link && (
               <a href={p.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-accent">
                 Live site <ArrowUpRight size={14} />
+              </a>
+            )}
+            {p.android && (
+              <a href={p.android} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-accent">
+                <PlayIcon size={13} /> Google Play
               </a>
             )}
             {p.github && (
