@@ -1,26 +1,37 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Providers from "./providers";
-import { site } from "./components/data";
+import { seo, site } from "./components/data";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
 
+// Favicon / app icons come from app/favicon.ico, app/icon.png and app/apple-icon.png.
+// The share image comes from app/opengraph-image.js (and twitter-image.js).
 export const metadata = {
   metadataBase: new URL(site.url),
-  title: `${site.name} | ${site.role}`,
-  description:
-    "Portfolio of Bheemudu Guguloth, a Senior Software Developer (4+ years) specialising in React, Next.js, TypeScript and Node.js. OTT platforms, real-estate CRMs, business platforms and mobile apps.",
-  keywords: ["Bheemudu Guguloth", "Full-stack developer", "React developer", "Next.js", "TypeScript", "Node.js", "Frontend developer Hyderabad"],
+  title: { default: seo.title, template: `%s | ${site.name}` },
+  description: seo.description,
+  keywords: seo.keywords,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: `${site.name} | ${site.role}`,
-    description: "I build full-stack products for web, mobile & TV.",
-    url: site.url,
-    siteName: site.name,
-    images: [{ url: site.photo }],
-    type: "website",
+    type: "profile",
+    url: "/",
+    siteName: `${site.name} – Portfolio`,
+    title: seo.title,
+    description: seo.description,
+    locale: "en_IN",
+    firstName: "Bheemudu",
+    lastName: "Guguloth",
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: seo.title,
+    description: seo.description,
+  },
+  robots: { index: true, follow: true },
 };
 
 export const viewport = {
