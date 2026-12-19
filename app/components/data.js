@@ -52,7 +52,7 @@ export const stats = [
 export const about = {
     paragraphs: [
         "I'm a full-stack developer who enjoys turning complex business workflows into interfaces that feel simple. I've shipped OTT platforms, real-estate products, CRM/CMS systems, job portals and business applications: frontend, backend, database and deployment.",
-        "At Bmax Projects in Hyderabad I'm building SalesBeez, a full-stack business platform with a website and a Capacitor mobile app, on React, TypeScript, Node.js and MySQL, deployed on a VPS. Before that I spent close to three years at Travelxp building web and Android TV experiences for a global travel OTT platform.",
+        "At Bmax Projects in Hyderabad I single-handedly built SalesBeez, an e-commerce platform with 10K+ Android downloads, and Vyma HRMS, a workforce and payroll suite, from scratch: frontend, backend, database, mobile apps and VPS deployment. Before that I spent close to three years at Travelxp building web and Android TV experiences for a global travel OTT platform.",
     ],
     domains: ["OTT & Streaming", "Real Estate", "CRM / CMS", "Business Platforms", "Job Portals", "HR & Approvals", "Catering & Delivery"],
 };
@@ -87,8 +87,10 @@ export const experience = [
         location: "Hyderabad",
         current: true,
         description:
-            "Developing SalesBeez, a full-stack business platform with a website and mobile app, owning features from the UI through the API and database to production.",
+            "Single-handedly built SalesBeez (e-commerce) and Vyma HRMS from scratch: web, Android apps, backend, database and production infrastructure.",
         highlights: [
+            "Shipped SalesBeez on web and Google Play: 10K+ downloads, 4.4★ rating",
+            "Built Vyma HRMS with geofenced selfie attendance, leave approvals and automated payroll on web, Android and Windows",
             "Building reusable, responsive frontend features in React and TypeScript",
             "Developing Node.js backend services and integrating them with a MySQL database",
             "Shipping the mobile app with Capacitor from the shared web codebase",
@@ -123,18 +125,35 @@ export const experience = [
     },
 ];
 
-// `link` / `github` are optional: leave them null and the button is hidden.
+// Optional fields: leave `link` / `github` / `android` null and the button is hidden.
+// `ios: "soon"` shows an "iOS coming soon" tag. `stats` shows small badges.
 // Several repos are private, so their code links are hidden.
 export const projects = [
     {
-        title: "SalesBeez – Business Platform",
-        category: "Full-stack · Web + Mobile",
+        title: "SalesBeez – E-commerce Platform",
+        category: "Solo build · Web + Android",
         description:
-            "Full-stack business platform with a website and mobile app. Frontend, backend, database integration and VPS deployment, end to end.",
+            "Online shopping platform for groceries, daily essentials, electronics and more, with rewards, franchises and a dark-store ordering flow. I built it solo from scratch: frontend, backend, database, mobile app, deployment and ongoing maintenance.",
         tech: ["TypeScript", "React", "Node.js", "MySQL", "Capacitor", "Hostinger VPS"],
-        link: "https://sales.real-beez.com/",
+        stats: ["10K+ downloads", "4.4★ on Google Play"],
+        link: "https://www.salesbeez.in/",
+        android: "https://play.google.com/store/apps/details?id=com.salesbeez.app",
+        ios: "soon",
         github: null,
         image: "/images/salesbeez.png",
+    },
+    {
+        title: "Vyma HRMS – Workforce Suite",
+        category: "Solo build · Web + Android + Desktop",
+        description:
+            "HRMS with geofenced GPS clock-in, live selfie verification, multi-tier leave approvals, automated payroll and payslips, manager portal and HR analytics, available on web, Android and Windows desktop.",
+        tech: ["React", "Node.js", "Capacitor", "GPS Geofencing", "Google Sign-In", "Payroll Engine"],
+        stats: ["Android · Web · Windows"],
+        link: "https://employer.salesbeez.in/",
+        android: "https://play.google.com/store/apps/details?id=com.vyma.hrms",
+        ios: "soon",
+        github: null,
+        image: "/images/vyma-hrms.png",
     },
     {
         title: "Real Beez – Real Estate CRM",
@@ -145,16 +164,6 @@ export const projects = [
         link: "https://deal-beez.com",
         github: "https://github.com/bheema-284/realbeez-backend",
         image: "/images/realbeez.png",
-    },
-    {
-        title: "HR Dashboard",
-        category: "Admin · Manager · Employee",
-        description:
-            "Role-based HR portal: attendance, leave and attendance-regularisation requests with manager approvals, payroll, employee directory and performance reviews.",
-        tech: ["React", "Redux Toolkit", "Node.js", "MongoDB", "Tailwind"],
-        link: "https://employer.real-beez.com/",
-        github: null,
-        image: "/images/hr.png",
     },
     {
         title: "Alpha Realty – Refer & Earn",
