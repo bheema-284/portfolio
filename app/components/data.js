@@ -14,7 +14,7 @@ export const site = {
     availabilityText: "Open to React / Full-Stack roles",
     url: "https://portfolio-bheema.vercel.app",
     resume: "https://drive.google.com/file/d/1vmPK_sx6XhQ-xWwHD2ORurXD9zDNdHbK/view?usp=sharing",
-    photo: "/images/picture1.png",
+    photo: "/images/profile.webp",
     photoAlt: "/images/bheema1.jpeg",
     experienceBadge: "4+",
     codeBadge: "React · Next · Node",

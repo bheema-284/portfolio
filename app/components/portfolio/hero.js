@@ -21,7 +21,7 @@ export default function Hero() {
         <div className="animate-aurora absolute -right-40 top-1/3 h-[380px] w-[480px] rounded-full bg-accent-2/15 blur-[120px] [animation-delay:-6s]" />
       </div>
 
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-14 px-6 lg:grid-cols-[1.25fr_1fr]">
+      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-14 px-1 sm:px-6 lg:grid-cols-[1.25fr_1fr]">
         <div>
           {site.available && (
             <motion.a
@@ -102,7 +102,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -8, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -left-6 top-10 rounded-2xl border border-line bg-card/80 px-4 py-3 shadow-xl backdrop-blur-xl"
+            className="absolute -left-1 sm:-left-6 top-10 rounded-2xl border border-line bg-card/80 px-4 py-3 shadow-xl backdrop-blur-xl"
           >
             <p className="text-2xl font-semibold">{site.experienceBadge}</p>
             <p className="text-xs text-muted">years shipping</p>
@@ -110,7 +110,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, 8, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -right-5 bottom-28 rounded-2xl border border-line bg-card/80 px-4 py-3 font-mono text-xs shadow-xl backdrop-blur-xl"
+            className="absolute -right-1 sm:-right-5 bottom-28 rounded-2xl border border-line bg-card/80 px-4 py-3 font-mono text-xs shadow-xl backdrop-blur-xl"
           >
             <span className="text-accent">&lt;</span>{site.codeBadge}<span className="text-accent"> /&gt;</span>
           </motion.div>

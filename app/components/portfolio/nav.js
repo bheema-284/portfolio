@@ -57,7 +57,7 @@ export default function Nav() {
   }, []);
 
   return (
-    <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
+    <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-1 sm:px-4">
       <nav
         className={`flex w-full max-w-3xl items-center justify-between gap-2 rounded-full border px-2 py-1.5 backdrop-blur-xl transition-all duration-300 ${scrolled ? "border-line bg-card/70 shadow-lg shadow-black/5" : "border-transparent bg-transparent"
           }`}
@@ -113,7 +113,7 @@ export default function Nav() {
             initial={{ opacity: 0, y: -8, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
-            className="absolute inset-x-4 top-16 rounded-3xl border border-line bg-card/95 p-2 shadow-2xl backdrop-blur-xl md:hidden"
+            className="absolute inset-x-1 sm:inset-x-4 top-16 rounded-3xl border border-line bg-card/95 p-2 shadow-2xl backdrop-blur-xl md:hidden"
           >
             {navLinks.map((l) => (
               <a

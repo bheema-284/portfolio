@@ -74,7 +74,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative mx-auto max-w-6xl px-6 py-14 sm:py-20">
+    <section id="contact" className="relative mx-auto max-w-6xl px-1 sm:px-6 py-14 sm:py-20">
       <div className="relative overflow-hidden rounded-[2rem] border border-line bg-card p-6 sm:p-12">
         <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 size-96 rounded-full bg-accent/15 blur-[100px]" />
         <div className="relative grid gap-12 lg:grid-cols-2">
@@ -134,7 +134,7 @@ export default function Contact() {
 
 export function Footer() {
   return (
-    <footer className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-line px-6 py-10 text-sm text-muted sm:flex-row">
+    <footer className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-line px-1 sm:px-6 py-10 text-sm text-muted sm:flex-row">
       <p>© {new Date().getFullYear()} {site.name}. Built with Next.js, Tailwind CSS & Framer Motion.</p>
       <a href="#home" className="inline-flex items-center gap-1.5 hover:text-fg">
         Back to top <ArrowUp size={14} />
