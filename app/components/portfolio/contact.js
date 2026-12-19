@@ -74,18 +74,18 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative mx-auto max-w-6xl px-6 py-24 sm:py-32">
-      <div className="relative overflow-hidden rounded-[2rem] border border-line bg-card p-6 sm:p-12">
+    <section id="contact" className="relative mx-auto max-w-6xl px-[5px] sm:px-6 py-14 sm:py-20">
+      <div className="relative overflow-hidden rounded-3xl border border-line bg-card p-4 sm:rounded-[2rem] sm:p-12">
         <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 size-96 rounded-full bg-accent/15 blur-[100px]" />
-        <div className="relative grid gap-12 lg:grid-cols-2">
+        <div className="relative grid gap-8 sm:gap-12 lg:grid-cols-2">
           <Reveal>
-            <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent">Contact</p>
-            <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">{contact.title}</h2>
-            <p className="mt-5 text-lg text-muted text-pretty">{contact.description}</p>
+            <p className="mb-2 font-mono text-xs uppercase sm:mb-3 tracking-[0.2em] text-accent">Contact</p>
+            <h2 className="text-[1.75rem] leading-tight font-semibold tracking-tight text-balance sm:text-5xl">{contact.title}</h2>
+            <p className="mt-4 text-base text-muted sm:mt-5 sm:text-lg text-pretty">{contact.description}</p>
 
             <button
               onClick={copyEmail}
-              className="group mt-8 flex w-full items-center justify-between gap-3 rounded-2xl border border-line bg-bg px-5 py-4 text-left transition hover:border-accent sm:w-auto"
+              className="group mt-6 flex w-full items-center justify-between gap-3 rounded-2xl border border-line bg-bg px-4 py-3 sm:mt-8 sm:px-5 sm:py-4 text-left transition hover:border-accent sm:w-auto"
             >
               <span className="flex items-center gap-3"><Mail size={18} className="text-accent" /> <span className="font-medium">{social.email}</span></span>
               <span className="flex items-center gap-1 text-xs text-muted">
@@ -98,7 +98,7 @@ export default function Contact() {
               <li className="flex items-center gap-3"><MapPin size={16} /> {site.location}</li>
             </ul>
 
-            <div className="mt-8 flex gap-3">
+            <div className="mt-6 flex flex-wrap gap-2 sm:mt-8 sm:gap-3">
               <a href={social.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm transition hover:bg-fg/5">
                 <LinkedinIcon size={15} /> LinkedIn <ArrowUpRight size={14} />
               </a>
@@ -134,7 +134,7 @@ export default function Contact() {
 
 export function Footer() {
   return (
-    <footer className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-line px-6 py-10 text-sm text-muted sm:flex-row">
+    <footer className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-line px-[5px] sm:px-6 py-8 sm:py-10 text-sm text-muted sm:flex-row">
       <p>© {new Date().getFullYear()} {site.name}. Built with Next.js, Tailwind CSS & Framer Motion.</p>
       <a href="#home" className="inline-flex items-center gap-1.5 hover:text-fg">
         Back to top <ArrowUp size={14} />

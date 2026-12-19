@@ -20,10 +20,10 @@ export function Reveal({ children, delay = 0, y = 24, className = "" }) {
 
 export function SectionHeading({ eyebrow, title, description, className = "" }) {
   return (
-    <Reveal className={`mb-12 max-w-2xl ${className}`}>
-      <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent">{eyebrow}</p>
-      <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">{title}</h2>
-      {description && <p className="mt-4 text-lg text-muted text-pretty">{description}</p>}
+    <Reveal className={`mb-8 sm:mb-10 max-w-2xl ${className}`}>
+      <p className="mb-2 font-mono text-xs uppercase sm:mb-3 tracking-[0.2em] text-accent">{eyebrow}</p>
+      <h2 className="text-[1.75rem] leading-tight font-semibold tracking-tight text-balance sm:text-5xl">{title}</h2>
+      {description && <p className="mt-3 text-base text-muted text-pretty sm:mt-4 sm:text-lg">{description}</p>}
     </Reveal>
   );
 }
@@ -69,7 +69,7 @@ export function Counter({ value, decimals = 0, suffix = "" }) {
 
 export function Chip({ children, className = "" }) {
   return (
-    <span className={`inline-flex items-center rounded-full border border-line bg-bg/60 px-3 py-1 text-xs text-muted ${className}`}>
+    <span className={`inline-flex items-center rounded-full border border-line bg-bg/60 px-2.5 py-1 text-[11px] sm:px-3 sm:text-xs text-muted ${className}`}>
       {children}
     </span>
   );
