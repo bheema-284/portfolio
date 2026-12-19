@@ -52,21 +52,21 @@ export const stats = [
 export const about = {
     paragraphs: [
         "I'm a full-stack developer who enjoys turning complex business workflows into interfaces that feel simple. I've shipped OTT platforms, real-estate products, CRM/CMS systems, job portals and business applications: frontend, backend, database and deployment.",
-        "At Bmax Projects in Hyderabad I single-handedly built SalesBeez, an e-commerce platform with 10K+ Android downloads, and Vyma HRMS, a workforce and payroll suite, from scratch: frontend, backend, database, mobile apps and VPS deployment. Before that I spent close to three years at Travelxp building web and Android TV experiences for a global travel OTT platform.",
+        "At Bmax Projects in Hyderabad I single-handedly built SalesBeez, an e-commerce platform with 10K+ Android downloads, and Vyma HRMS, a multi-tenant, subscription-based HR SaaS with web, Android and Tauri desktop apps, from scratch: frontend, backend, database, mobile apps and VPS deployment. Before that I spent close to three years at Travelxp building web and Android TV experiences for a global travel OTT platform.",
     ],
-    domains: ["OTT & Streaming", "Real Estate", "CRM / CMS", "Business Platforms", "Job Portals", "HR & Approvals", "Catering & Delivery"],
+    domains: ["OTT & Streaming", "Real Estate", "CRM / CMS", "Business Platforms", "Job Portals", "HR SaaS & Payroll", "Catering & Delivery"],
 };
 
 export const marquee = [
     "React", "Next.js", "TypeScript", "Node.js", "Express", "MySQL", "MongoDB", "PostgreSQL",
-    "Capacitor", "React Native", "Tailwind CSS", "Redux Toolkit", "REST APIs", "JWT",
+    "Capacitor", "Tauri", "React Native", "Tailwind CSS", "Redux Toolkit", "REST APIs", "JWT",
     "Hostinger VPS", "Nginx", "PM2", "Vercel", "Git", "Figma", "JIRA",
 ];
 
 export const competencies = [
     { icon: "Code", title: "Frontend Engineering", description: "React, Next.js (SSR/SSG), TypeScript, Tailwind CSS, Material UI: reusable, responsive, high-performance UIs." },
     { icon: "Server", title: "Backend & APIs", description: "Node.js, Express, RESTful APIs and JWT authentication, wired end-to-end with frontend modules." },
-    { icon: "Smartphone", title: "Mobile & TV", description: "Capacitor apps from a web codebase, React Native for Android, iOS and Android TV." },
+    { icon: "Smartphone", title: "Mobile, Desktop & TV", description: "Capacitor mobile apps and Tauri desktop apps from a web codebase, plus React Native for Android, iOS and Android TV." },
     { icon: "Database", title: "Databases", description: "MySQL, MongoDB / Mongoose, PostgreSQL (basic) and Firebase: modelling, queries and integration." },
     { icon: "Cloud", title: "Deployment & DevOps", description: "Production deploys on Hostinger VPS with Nginx and PM2, plus Vercel; maintenance and releases." },
     { icon: "Gauge", title: "Performance & Quality", description: "Caching, code-splitting, cross-browser testing and Agile delivery with JIRA, Git and Figma." },
@@ -75,7 +75,7 @@ export const competencies = [
 export const stack = [
     { group: "Frontend", level: "Expert", items: ["React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "SCSS", "Material UI", "Bootstrap"] },
     { group: "Backend & Databases", level: "Proficient", items: ["Node.js", "Express.js", "REST APIs", "JWT", "MySQL", "MongoDB", "PostgreSQL", "Firebase"] },
-    { group: "Mobile & State", level: "Proficient", items: ["Capacitor", "React Native", "Android", "Redux Toolkit", "Context API"] },
+    { group: "Mobile & State", level: "Proficient", items: ["Capacitor", "Tauri (desktop)", "React Native", "Android", "Redux Toolkit", "Context API"] },
     { group: "Deployment & Tools", level: "Daily driver", items: ["Hostinger VPS", "Nginx", "PM2", "Vercel", "Git", "Bitbucket", "JIRA", "Figma", "Postman"] },
 ];
 
@@ -90,7 +90,7 @@ export const experience = [
             "Single-handedly built SalesBeez (e-commerce) and Vyma HRMS from scratch: web, Android apps, backend, database and production infrastructure.",
         highlights: [
             "Shipped SalesBeez on web and Google Play: 10K+ downloads, 4.4★ rating",
-            "Built Vyma HRMS with geofenced selfie attendance, leave approvals and automated payroll on web, Android and Windows",
+            "Built Vyma HRMS, a multi-tenant, subscription-based HR SaaS with geofenced selfie attendance, leave approvals and automated payroll, on web, Android and a Tauri desktop app",
             "Building reusable, responsive frontend features in React and TypeScript",
             "Developing Node.js backend services and integrating them with a MySQL database",
             "Shipping the mobile app with Capacitor from the shared web codebase",
@@ -143,12 +143,12 @@ export const projects = [
         image: "/images/salesbeez.png",
     },
     {
-        title: "Vyma HRMS – Workforce Suite",
+        title: "Vyma HRMS – Multi-tenant SaaS",
         category: "Solo build · Web + Android + Desktop",
         description:
-            "HRMS with geofenced GPS clock-in, live selfie verification, multi-tier leave approvals, automated payroll and payslips, manager portal and HR analytics, available on web, Android and Windows desktop.",
-        tech: ["React", "Node.js", "Capacitor", "GPS Geofencing", "Google Sign-In", "Payroll Engine"],
-        stats: ["Android · Web · Windows"],
+            "Subscription-based HRMS SaaS: any company can sign up, pick a plan and run its workforce with geofenced GPS clock-in, selfie verification, multi-tier leave approvals, automated payroll and payslips, and HR analytics. I built it solo end to end: frontend, backend, database, the Android app, a Tauri desktop app, and ongoing maintenance.",
+        tech: ["React", "Node.js", "Multi-tenant SaaS", "Subscriptions", "Capacitor", "Tauri", "GPS Geofencing"],
+        stats: ["Multi-tenant SaaS", "Web · Android · Desktop"],
         link: "https://employer.salesbeez.in/",
         android: "https://play.google.com/store/apps/details?id=com.vyma.hrms",
         ios: "soon",

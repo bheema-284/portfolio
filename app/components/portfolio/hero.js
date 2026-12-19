@@ -13,7 +13,7 @@ const fadeUp = (delay) => ({
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-[100svh] items-center overflow-hidden pb-16 pt-32">
+    <section id="home" className="relative flex min-h-[100svh] items-center overflow-hidden pb-12 pt-28">
       {/* Background */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="bg-grid absolute inset-0" />

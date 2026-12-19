@@ -20,7 +20,7 @@ export function Reveal({ children, delay = 0, y = 24, className = "" }) {
 
 export function SectionHeading({ eyebrow, title, description, className = "" }) {
   return (
-    <Reveal className={`mb-12 max-w-2xl ${className}`}>
+    <Reveal className={`mb-8 sm:mb-10 max-w-2xl ${className}`}>
       <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent">{eyebrow}</p>
       <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">{title}</h2>
       {description && <p className="mt-4 text-lg text-muted text-pretty">{description}</p>}

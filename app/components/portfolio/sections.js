@@ -13,7 +13,7 @@ const icons = { Code, Server, Smartphone, Database, Gauge, Workflow, Cloud };
 
 function Section({ id, children, className = "" }) {
   return (
-    <section id={id} className={`relative mx-auto max-w-6xl px-6 py-24 sm:py-32 ${className}`}>
+    <section id={id} className={`relative mx-auto max-w-6xl px-6 py-14 sm:py-20 ${className}`}>
       {children}
     </section>
   );
