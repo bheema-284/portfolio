@@ -3,13 +3,13 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useSpring } from "framer-motion";
 import {
-  ArrowUpRight, Award, Briefcase, Clock, Code, Database, Gauge, GraduationCap,
+  ArrowUpRight, Award, Briefcase, Clock, Cloud, Code, Database, Gauge, GraduationCap,
   Server, Smartphone, Sparkles, Workflow,
 } from "lucide-react";
 import { about, awards, competencies, education, experience, projects, site, stack, stats } from "../data";
 import { Chip, Counter, GithubIcon, Reveal, SectionHeading, SpotlightCard } from "./ui";
 
-const icons = { Code, Server, Smartphone, Database, Gauge, Workflow };
+const icons = { Code, Server, Smartphone, Database, Gauge, Workflow, Cloud };
 
 function Section({ id, children, className = "" }) {
   return (
@@ -196,9 +196,11 @@ export function Experience() {
 /* -------------------------------- Projects -------------------------------- */
 
 function ProjectCard({ p, index }) {
+  const Media = p.link ? "a" : "div";
+  const mediaProps = p.link ? { href: p.link, target: "_blank", rel: "noopener noreferrer", "aria-label": `Open ${p.title}` } : {};
   return (
     <SpotlightCard className="flex h-full flex-col">
-      <a href={p.link} target="_blank" rel="noopener noreferrer" className="relative block aspect-[16/10] overflow-hidden border-b border-line" aria-label={`Open ${p.title}`}>
+      <Media {...mediaProps} className="relative block aspect-[16/10] overflow-hidden border-b border-line">
         <Image
           src={p.image}
           alt={p.title}
@@ -206,11 +208,15 @@ function ProjectCard({ p, index }) {
           sizes="(min-width: 768px) 50vw, 100vw"
           className="object-cover object-top transition duration-700 group-hover:scale-[1.04]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 transition group-hover:opacity-100" />
-        <span className="absolute right-4 top-4 grid size-10 translate-y-2 place-items-center rounded-full bg-white text-black opacity-0 transition group-hover:translate-y-0 group-hover:opacity-100">
-          <ArrowUpRight size={18} />
-        </span>
-      </a>
+        {p.link && (
+          <>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 transition group-hover:opacity-100" />
+            <span className="absolute right-4 top-4 grid size-10 translate-y-2 place-items-center rounded-full bg-white text-black opacity-0 transition group-hover:translate-y-0 group-hover:opacity-100">
+              <ArrowUpRight size={18} />
+            </span>
+          </>
+        )}
+      </Media>
       <div className="flex flex-1 flex-col p-6">
         <div className="flex items-center justify-between font-mono text-xs text-muted">
           <span>{p.category}</span>
@@ -221,16 +227,20 @@ function ProjectCard({ p, index }) {
         <div className="mt-5 flex flex-wrap gap-2">
           {p.tech.map((t) => <Chip key={t}>{t}</Chip>)}
         </div>
-        <div className="mt-6 flex items-center gap-4 text-sm font-medium">
-          <a href={p.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-accent">
-            Live site <ArrowUpRight size={14} />
-          </a>
-          {p.github && (
-            <a href={p.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-muted hover:text-fg">
-              <GithubIcon size={14} /> Code
-            </a>
-          )}
-        </div>
+        {(p.link || p.github) && (
+          <div className="mt-6 flex items-center gap-4 text-sm font-medium">
+            {p.link && (
+              <a href={p.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-accent">
+                Live site <ArrowUpRight size={14} />
+              </a>
+            )}
+            {p.github && (
+              <a href={p.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-muted hover:text-fg">
+                <GithubIcon size={14} /> Code
+              </a>
+            )}
+          </div>
+        )}
       </div>
     </SpotlightCard>
   );

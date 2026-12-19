@@ -104,7 +104,7 @@ export default function Hero() {
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="absolute -left-6 top-10 rounded-2xl border border-line bg-card/80 px-4 py-3 shadow-xl backdrop-blur-xl"
           >
-            <p className="text-2xl font-semibold">3.5+</p>
+            <p className="text-2xl font-semibold">{site.experienceBadge}</p>
             <p className="text-xs text-muted">years shipping</p>
           </motion.div>
           <motion.div
@@ -112,7 +112,7 @@ export default function Hero() {
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
             className="absolute -right-5 bottom-28 rounded-2xl border border-line bg-card/80 px-4 py-3 font-mono text-xs shadow-xl backdrop-blur-xl"
           >
-            <span className="text-accent">&lt;</span>React · Next · RN<span className="text-accent"> /&gt;</span>
+            <span className="text-accent">&lt;</span>{site.codeBadge}<span className="text-accent"> /&gt;</span>
           </motion.div>
         </motion.div>
       </div>

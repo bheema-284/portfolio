@@ -10,11 +10,11 @@ export const metadata = {
   metadataBase: new URL(site.url),
   title: `${site.name} | ${site.role}`,
   description:
-    "Portfolio of Bheemudu Guguloth, a Senior Software Developer specialising in React, Next.js, React Native and the MERN stack. OTT, real-estate CRM and enterprise dashboards.",
-  keywords: ["Bheemudu Guguloth", "MERN developer", "React developer", "Next.js", "React Native", "Frontend developer Hyderabad"],
+    "Portfolio of Bheemudu Guguloth, a Senior Software Developer (4+ years) specialising in React, Next.js, TypeScript and Node.js. OTT platforms, real-estate CRMs, business platforms and mobile apps.",
+  keywords: ["Bheemudu Guguloth", "Full-stack developer", "React developer", "Next.js", "TypeScript", "Node.js", "Frontend developer Hyderabad"],
   openGraph: {
     title: `${site.name} | ${site.role}`,
-    description: "I build fast, scalable products for web, mobile & TV.",
+    description: "I build full-stack products for web, mobile & TV.",
     url: site.url,
     siteName: site.name,
     images: [{ url: site.photo }],
