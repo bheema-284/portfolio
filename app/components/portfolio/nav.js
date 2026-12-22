@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { Command, Menu, Moon, Sun, X } from "lucide-react";
@@ -63,8 +64,8 @@ export default function Nav() {
           }`}
       >
         <a href="#home" className="flex items-center gap-2 rounded-full py-1 pl-1 pr-3" aria-label="Back to top">
-          <span className="grid size-8 place-items-center rounded-full bg-fg font-mono text-xs font-bold text-bg">{site.initials}</span>
-          <span className="hidden text-sm font-medium sm:block">{site.shortName}</span>
+          <Image src="/images/logo-mark.png" alt="" width={32} height={32} className="size-8 rounded-[10px] ring-1 ring-line" />
+          <span className="hidden text-sm font-semibold tracking-tight sm:block">{site.name}</span>
         </a>
 
         <ul className="hidden items-center md:flex">
