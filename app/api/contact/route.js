@@ -68,7 +68,7 @@ export async function POST(req) {
 
         // 2️⃣ Thank you email to the person who contacted you (HR / friend / recruiter)
         const userMailOptions = {
-            from: `"Bheema G – MERN Architect" <${process.env.EMAIL_USER}>`,
+            from: `"Bheema Guguloth – MERN Architect" <${process.env.EMAIL_USER}>`,
             to: value.email,
             subject: `🚀 Thank you for connecting, ${value.name} – Let's build the future together`,
             html: `
@@ -76,7 +76,7 @@ export async function POST(req) {
       
       <!-- Header with brand -->
       <div style="text-align: center; margin-bottom: 32px;">
-        <h1 style="color: #059669; font-size: 28px; font-weight: 800; margin: 0;">Bheema G</h1>
+        <h1 style="color: #059669; font-size: 28px; font-weight: 800; margin: 0;">Bheema Guguloth</h1>
         <p style="color: #4b5563; font-size: 16px; margin-top: 4px;">Senior Full‑Stack Engineer | MERN • React Native • Flutter</p>
         <div style="width: 60px; height: 4px; background: #10b981; margin: 16px auto 0; border-radius: 4px;"></div>
       </div>
@@ -118,7 +118,7 @@ export async function POST(req) {
       <!-- Signature -->
       <div style="border-top: 1px solid #e5e7eb; padding-top: 20px; text-align: center;">
         <p style="font-size: 14px; color: #4b5563; margin: 0;">With gratitude,</p>
-        <p style="font-size: 18px; font-weight: 700; color: #059669; margin: 4px 0 0;">Bheema G</p>
+        <p style="font-size: 18px; font-weight: 700; color: #059669; margin: 4px 0 0;">Bheema Guguloth</p>
         <p style="font-size: 14px; color: #6b7280; margin: 4px 0;">+91 9000133416 / 8309819073  |  bheemudug@gmail.com</p>
         <p style="font-size: 12px; color: #9ca3af; margin-top: 16px;">This is an automated confirmation – feel free to reply directly.</p>
       </div>

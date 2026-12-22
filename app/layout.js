@@ -24,7 +24,7 @@ export const metadata = {
     description: seo.description,
     locale: "en_IN",
     firstName: "Bheema",
-    lastName: "G",
+    lastName: "Guguloth",
   },
   twitter: {
     card: "summary_large_image",

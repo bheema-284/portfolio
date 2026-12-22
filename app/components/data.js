@@ -3,7 +3,7 @@
 // Content synced with résumé (Dec 2026) and GitHub profile.
 
 export const site = {
-    name: "Bheema G",
+    name: "Bheema Guguloth",
     shortName: "Bheema",
     initials: "BG",
     role: "Senior Software Developer",
@@ -23,14 +23,14 @@ export const site = {
 // Search-engine + link-preview text (used by app/layout.js and app/opengraph-image.js).
 // After changing this, re-check shared links with LinkedIn Post Inspector / opengraph.xyz.
 export const seo = {
-    title: "Bheema G | Senior Full-Stack Developer (React, Next.js, Node.js)",
+    title: "Bheema Guguloth | Senior Full-Stack Developer (React, Next.js, Node.js)",
     description:
         "Senior Software Developer with 4+ years building full-stack web, mobile & desktop products. Solo builder of SalesBeez (10K+ downloads) and Vyma HRMS SaaS.",
     ogHeadline: "Senior Full-Stack Developer",
     ogTagline: "Built SalesBeez (10K+ downloads) & Vyma HRMS SaaS solo, end to end.",
     ogChips: ["React", "Next.js", "Node.js", "TypeScript"],
     keywords: [
-        "Bheema G", "Bheema", "Bheema developer", "Full-stack developer", "Senior software developer",
+        "Bheema Guguloth", "Bheema", "Bheema developer", "Full-stack developer", "Senior software developer",
         "React developer", "Next.js developer", "Node.js developer", "TypeScript",
         "React Native", "Capacitor", "Tauri", "SaaS developer", "Hyderabad",
     ],
