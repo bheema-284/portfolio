@@ -7,7 +7,17 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "sw
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
 
 // Favicon / app icons come from app/favicon.ico, app/icon.png and app/apple-icon.png.
-// The share image comes from app/opengraph-image.js (and twitter-image.js).
+// The share image is public/og-image.jpg, served at a plain, fixed URL (no hash query string)
+// because WhatsApp drops link-preview images whose URL it can't handle.
+const shareImage = {
+  url: `${site.url}/og-image.jpg`,
+  secureUrl: `${site.url}/og-image.jpg`,
+  width: 1200,
+  height: 630,
+  type: "image/jpeg",
+  alt: `${site.name} – Senior Full-Stack Developer`,
+};
+
 export const metadata = {
   metadataBase: new URL(site.url),
   title: { default: seo.title, template: `%s | ${site.name}` },
@@ -25,11 +35,13 @@ export const metadata = {
     locale: "en_IN",
     firstName: "Bheema",
     lastName: "Guguloth",
+    images: [shareImage],
   },
   twitter: {
     card: "summary_large_image",
     title: seo.title,
     description: seo.description,
+    images: [shareImage],
   },
   robots: { index: true, follow: true },
 };
