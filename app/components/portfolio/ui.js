@@ -21,7 +21,7 @@ export function Reveal({ children, delay = 0, y = 24, className = "" }) {
 export function SectionHeading({ eyebrow, title, description, className = "" }) {
   return (
     <Reveal className={`mb-8 sm:mb-10 max-w-2xl ${className}`}>
-      <p className="mb-2 font-mono text-xs uppercase sm:mb-3 tracking-[0.2em] text-accent">{eyebrow}</p>
+      <p className="mb-2 flex items-center gap-3 font-mono text-xs uppercase sm:mb-3 tracking-[0.2em] text-accent"><span aria-hidden className="h-px w-8 bg-gradient-to-r from-accent to-transparent" />{eyebrow}</p>
       <h2 className="text-[1.75rem] leading-tight font-semibold tracking-tight text-balance sm:text-5xl">{title}</h2>
       {description && <p className="mt-3 text-base text-muted text-pretty sm:mt-4 sm:text-lg">{description}</p>}
     </Reveal>
@@ -40,13 +40,14 @@ export function SpotlightCard({ children, className = "" }) {
         x.set(e.clientX - r.left);
         y.set(e.clientY - r.top);
       }}
-      className={`group relative overflow-hidden rounded-3xl border border-line bg-card transition-colors duration-300 hover:border-[color-mix(in_oklab,var(--accent)_35%,transparent)] ${className}`}
+      className={`group relative overflow-hidden rounded-3xl border border-line bg-card transition duration-300 hover:-translate-y-0.5 hover:border-[color-mix(in_oklab,var(--accent)_35%,transparent)] hover:shadow-[0_20px_50px_-24px_color-mix(in_oklab,var(--accent)_45%,transparent)] ${className}`}
     >
       <motion.div
         aria-hidden
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{ background }}
       />
+      <div aria-hidden className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[color-mix(in_oklab,var(--accent)_45%,transparent)] to-transparent opacity-60" />
       <div className="relative h-full">{children}</div>
     </div>
   );

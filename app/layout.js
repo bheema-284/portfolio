@@ -23,8 +23,8 @@ export const metadata = {
     title: seo.title,
     description: seo.description,
     locale: "en_IN",
-    firstName: "Bheemudu",
-    lastName: "Guguloth",
+    firstName: "Bheema",
+    lastName: "G",
   },
   twitter: {
     card: "summary_large_image",

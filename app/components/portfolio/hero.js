@@ -51,7 +51,7 @@ export default function Hero() {
           <motion.div {...fadeUp(0.32)} className="mt-7 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-3">
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-full bg-fg px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-medium text-bg transition hover:opacity-90"
+              className="group inline-flex items-center gap-2 rounded-full bg-fg px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-medium text-bg shadow-[0_0_0_0_transparent] transition hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-8px_var(--accent)]"
             >
               View my work
               <ArrowDownRight size={16} className="transition group-hover:rotate-[-45deg]" />
@@ -60,7 +60,7 @@ export default function Hero() {
               href={site.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-line bg-card/50 px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-medium backdrop-blur transition hover:bg-card"
+              className="inline-flex items-center gap-2 rounded-full border border-line bg-card/50 px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-medium backdrop-blur transition hover:-translate-y-0.5 hover:border-accent/50 hover:bg-card"
             >
               Résumé <ArrowUpRight size={16} />
             </a>
@@ -73,6 +73,16 @@ export default function Hero() {
               </a>
             </div>
           </motion.div>
+
+          <motion.dl {...fadeUp(0.4)} className="mt-8 flex max-w-md divide-x divide-line rounded-2xl border border-line bg-card/40 backdrop-blur sm:mt-10">
+            {hero.proof.map((p) => (
+              <div key={p.label} className="flex-1 px-3 py-3 sm:px-4">
+                <dt className="sr-only">{p.label}</dt>
+                <dd className="text-xl font-semibold tracking-tight sm:text-2xl">{p.value}</dd>
+                <dd className="text-[11px] leading-tight text-muted sm:text-xs">{p.label}</dd>
+              </div>
+            ))}
+          </motion.dl>
         </div>
 
         {/* Portrait */}
@@ -82,6 +92,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.2, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="relative mx-auto w-full max-w-sm"
         >
+          <div aria-hidden className="absolute -inset-6 rounded-[3rem] bg-gradient-to-br from-accent/25 to-accent-2/25 blur-3xl" />
           <div className="absolute -inset-px rounded-[2rem] bg-gradient-to-br from-accent/60 via-transparent to-accent-2/60" />
           <div className="relative overflow-hidden rounded-[2rem] border border-line bg-card">
             <Image
@@ -93,7 +104,7 @@ export default function Hero() {
               className="aspect-[4/5] w-full object-cover object-top"
             />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 text-white">
-              <p className="text-lg font-semibold">{site.name}</p>
+              <p className="flex items-center gap-2 text-lg font-semibold">{site.name}<span className="size-2 rounded-full bg-accent shadow-[0_0_10px_var(--accent)]" aria-hidden /></p>
               <p className="text-sm text-white/75">{site.role}</p>
               <p className="mt-2 flex items-center gap-1.5 text-xs text-white/70"><MapPin size={12} /> {site.location}</p>
             </div>

@@ -3,7 +3,7 @@
 // Content synced with résumé (Dec 2026) and GitHub profile.
 
 export const site = {
-    name: "Bheemudu Guguloth",
+    name: "Bheema G",
     shortName: "Bheema",
     initials: "BG",
     role: "Senior Software Developer",
@@ -23,14 +23,14 @@ export const site = {
 // Search-engine + link-preview text (used by app/layout.js and app/opengraph-image.js).
 // After changing this, re-check shared links with LinkedIn Post Inspector / opengraph.xyz.
 export const seo = {
-    title: "Bheemudu Guguloth | Senior Full-Stack Developer (React, Next.js, Node.js)",
+    title: "Bheema G | Senior Full-Stack Developer (React, Next.js, Node.js)",
     description:
         "Senior Software Developer with 4+ years building full-stack web, mobile & desktop products. Solo builder of SalesBeez (10K+ downloads) and Vyma HRMS SaaS.",
     ogHeadline: "Senior Full-Stack Developer",
     ogTagline: "Built SalesBeez (10K+ downloads) & Vyma HRMS SaaS solo, end to end.",
     ogChips: ["React", "Next.js", "Node.js", "TypeScript"],
     keywords: [
-        "Bheemudu Guguloth", "Bheema Guguloth", "Full-stack developer", "Senior software developer",
+        "Bheema G", "Bheema", "Bheema developer", "Full-stack developer", "Senior software developer",
         "React developer", "Next.js developer", "Node.js developer", "TypeScript",
         "React Native", "Capacitor", "Tauri", "SaaS developer", "Hyderabad",
     ],
@@ -52,10 +52,16 @@ export const navLinks = [
 ];
 
 export const hero = {
-    greeting: "Hi, I'm Bheemudu",
+    greeting: "Hi, I'm Bheema",
     headline: ["I build full-stack products", "for web, mobile & TV."],
     summary:
         "Senior Software Developer with 4+ years building responsive web and mobile apps with React, Next.js, TypeScript and Node.js, from OTT platforms to real-estate CRMs and business platforms, shipped all the way to production.",
+    // Small proof row under the hero buttons
+    proof: [
+        { value: "4+", label: "years shipping" },
+        { value: "10K+", label: "app downloads" },
+        { value: "2", label: "products built solo" },
+    ],
 };
 
 export const stats = [

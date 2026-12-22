@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useContext, useState } from "react";
 import { ArrowUp, ArrowUpRight, Check, Copy, Loader2, Mail, MapPin, Phone, Send } from "lucide-react";
 import RootContext from "../config/rootcontext";
@@ -135,7 +136,7 @@ export default function Contact() {
 export function Footer() {
   return (
     <footer className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-line px-[5px] sm:px-6 py-8 sm:py-10 text-sm text-muted sm:flex-row">
-      <p>© {new Date().getFullYear()} {site.name}. Built with Next.js, Tailwind CSS & Framer Motion.</p>
+      <p className="flex items-center gap-2"><Image src="/images/logo-mark.png" alt="" width={24} height={24} className="size-6 rounded-md" />© {new Date().getFullYear()} {site.name}. Built with Next.js, Tailwind CSS & Framer Motion.</p>
       <a href="#home" className="inline-flex items-center gap-1.5 hover:text-fg">
         Back to top <ArrowUp size={14} />
       </a>
